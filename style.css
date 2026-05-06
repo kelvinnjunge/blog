@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+
+.site-header{
+    padding: 1.5rem;
+    border-bottom: 1px solid;
+
+}
+
+.header_inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+nav ul {
+    display: flex;
+    gap:  1.25rem;
+}
+
+.logo{
+    font-weight: 800;
+}
+
+.btn{
+    display: inline-block;
+    padding: 2rem;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.hero{
+    padding: 5rem 0;
+    text-align:  center;
+}
+
+.about,.project{
+    padding: 4rem 0;
+}
+
+
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px, 1fr));
+}
+
+.project{
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid;
+    margin: 1rem
+}
+
